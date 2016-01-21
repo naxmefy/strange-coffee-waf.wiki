@@ -11,8 +11,8 @@ It should gives:
 
 * nice predefined conventions to skip configurations
 * a logical and modularized structure
-* a small syntax to develop (like coffee-script (>^.^)>)
-* a way to define own dsl? (that would be really amazing (>O.o)>)
+* a small syntax to develop - like coffee-script (>^.^)>
+* a way to define own dsl? - that would be really amazing (>O.o)>
 
 It should allows:
 
@@ -46,19 +46,81 @@ Let's do our best to create an amazing tool...our?...my..or..me...wtf?
 Let's get ready to ruuummbbblllleee (>^.~)>!
 
 ### 1. Prerequisites
-The only thing you need is node.js (>o.O)>...really...
+The only thing you need is node.js <(o.O<) ...really
 
 You can downloaded it [here](https://nodejs.org/en/).
 
 ### 2. Installation
 Auraya prefers a global installation so type:
+
 ```Shell
 $ npm install --global auraya
 ```
+
 Now you are ready to begin with your first auraya project (>^.^)>!
 
 ### 3. Basic Usage
+The first thing you should do is to create a new project. A project is
+the base of an auraya application. It holds the primary configuration and
+all the modules... but it is more...you will see it later <(^.^<)
+
+Let's create an project. Type:
+
+```Shell
+$ auraya new hello-world
+```
+
+The ``` new ``` command will create a new auraya project for you. In
+this example the projectname will be **"hello-world"**. Projectnames
+are like npm module names (>^.^)>. Rules for them can be found
+[here](https://docs.npmjs.com/files/package.json#name).
+
+Let's switch inside the project folder. Type:
+
+```Shell
+$ cd hello-world
+```
+
+You'll find some folders and some files. More information about
+auraya project structures can be found [here](/Project-Structure).
+
+Now we got an auraya project and we can run it.
+Let's start the application. Type:
+
+```Shell
+$ auraya start
+```
+
+> These commands are also possible to start, but ``` auraya start ```
+is preffered.
+>
+```Shell
+$ npm start
+```
+>
+```Shell
+$ node run.js
+```
+
+Now we can open our browser and goto http://localhost:3000.
+We should see the welcome page of our auraya application.
+
 ### 4. More informations
+You created a simple auraya project? Now you can do much more. Create
+your first module, read a [book](#1-books), watch a
+[tutorial](#2-tutorials) or visit our [showcases](#3-schowcases).
+
+You can also read:
+
+* [API documentation](/API)
+* [CLI documentation](/CLI)
+* [Contributing documentation](/Contributing)
+
+Or write a blog post, a twitter tweet or a facebook post to share your new
+knowlegde about auraya with world (>^.^)>!!!
+
+And if you find a bug...open an issue (>-.-)>...
+
 ## 2. Conventions
 ## 3. Structure
 ## 4. ODM
