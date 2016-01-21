@@ -121,6 +121,8 @@ knowlegde about auraya with world (>^.^)>!!!
 
 And if you find a bug...open an issue (>-.-)>...
 
+**But if not!!! go ahead and read more here!! (>^.^)>**
+
 ## 2. Conventions
 ## 3. Structure
 ## 4. ODM
