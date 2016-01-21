@@ -36,7 +36,11 @@ Let's do our best to create an amazing tool...our?...my..or..me...wtf?
 3. [Structure](#3-structure)
 4. [ODM](#4-odm)
 5. [Security](#5-security)
-6. [Books / Tutorials / Showcases](#6-books-tutorials-showcases)
+6. [More](#6-more)
+  1. [Books](#1-books)
+  2. [Tutorials](#2-tutorials)
+  3. [Schowcases](#3-schowcases)
+
 
 ## 1. Getting started
 Let's get ready to ruuummbbblllleee (>^.~)>!
@@ -47,10 +51,26 @@ The only thing you need is node.js (>o.O)>...really...
 You can downloaded it [here](https://nodejs.org/en/).
 
 ### 2. Installation
+Auraya prefers a global installation so type:
+```Shell
+$ npm install --global auraya
+```
+Now you are ready to begin with your first auraya project (>^.^)>!
+
 ### 3. Basic Usage
 ### 4. More informations
 ## 2. Conventions
 ## 3. Structure
 ## 4. ODM
 ## 5. Security
-## 6. Books / Tutorials / Schowcases
+## 6. More
+Books, tutorials and showcases. See who and how is using auraya (>^.^)>!
+
+### 1. Books
+Nobody wrote a book...yet (>T.T)>
+
+### 2. Tutorials
+Nobody wrote (or cast) a tutorial...yet (>T.T)>
+
+### 3. Schowcases
+Nobody used it...yet (>T.T)>
